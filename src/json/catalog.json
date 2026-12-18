@@ -1,23 +1,35 @@
 {
-  "totalCount": 30,
+  "totalCount": 27,
   "repositories": [
     {
-      "ownerRepo": "NakaokaRei/SwiftAutoGUI",
-      "sha": "0148ef2696a760336912c28f675f769e5be86a10",
-      "date": 1763153459000,
-      "rawURL": "https://raw.githubusercontent.com/NakaokaRei/SwiftAutoGUI/0148ef2696a760336912c28f675f769e5be86a10/README.md"
-    },
-    {
       "ownerRepo": "Hacknock/leadyou",
-      "sha": "d3c6ec1c977448500c06041f9b86c544c0d24e83",
-      "date": 1762044247000,
-      "rawURL": "https://raw.githubusercontent.com/Hacknock/leadyou/d3c6ec1c977448500c06041f9b86c544c0d24e83/README.md"
+      "sha": "c220687dab92c9fc630b5a49fa1af77629be0bd6",
+      "date": 1797616495000,
+      "rawURL": "https://raw.githubusercontent.com/Hacknock/leadyou/c220687dab92c9fc630b5a49fa1af77629be0bd6/README.md"
     },
     {
       "ownerRepo": "Kyome22/GitGrass",
-      "sha": "ca575253e3fa5b50581ecf516dad95987d2246f3",
-      "date": 1755432688000,
-      "rawURL": "https://raw.githubusercontent.com/Kyome22/GitGrass/ca575253e3fa5b50581ecf516dad95987d2246f3/README.md"
+      "sha": "f6c33f9144f6afc7b7ee2ae5433a1850b4f4a8f5",
+      "date": 1797208098000,
+      "rawURL": "https://raw.githubusercontent.com/Kyome22/GitGrass/f6c33f9144f6afc7b7ee2ae5433a1850b4f4a8f5/README.md"
+    },
+    {
+      "ownerRepo": "moneyforward-i/terraform-aws-admina-integration",
+      "sha": "945d138774e08e010d5feddcc964602972919a3e",
+      "date": 1796260655000,
+      "rawURL": "https://raw.githubusercontent.com/moneyforward-i/terraform-aws-admina-integration/945d138774e08e010d5feddcc964602972919a3e/README.md"
+    },
+    {
+      "ownerRepo": "NakaokaRei/SwiftAutoGUI",
+      "sha": "fcb665f737a89bee277ab32d5d242b0cf921f768",
+      "date": 1794182369000,
+      "rawURL": "https://raw.githubusercontent.com/NakaokaRei/SwiftAutoGUI/fcb665f737a89bee277ab32d5d242b0cf921f768/README.md"
+    },
+    {
+      "ownerRepo": "Accord33/LOVEStackInterpreter",
+      "sha": "3c132b96031f55bdf81d0b638f328bd9e91cb768",
+      "date": 1745415352000,
+      "rawURL": "https://raw.githubusercontent.com/Accord33/LOVEStackInterpreter/3c132b96031f55bdf81d0b638f328bd9e91cb768/README.md"
     },
     {
       "ownerRepo": "Accord33/LOVEStackInterpreter",
@@ -32,22 +44,10 @@
       "rawURL": "https://raw.githubusercontent.com/KoheiKanagu/garage/1bf988ca4645cc43cadf08963c438b743f86a5cd/README.md"
     },
     {
-      "ownerRepo": "yasutakatou/code-lc4ri",
-      "sha": "1cd3cd3db5a86c2e249b0c1eedce5b7f56313245",
-      "date": 1741520270000,
-      "rawURL": "https://raw.githubusercontent.com/yasutakatou/code-lc4ri/1cd3cd3db5a86c2e249b0c1eedce5b7f56313245/README.md"
-    },
-    {
       "ownerRepo": "Kyome22/NSCatWindow",
       "sha": "f1c7f3437704cd91dd548b382097c91587bc6dbf",
       "date": 1740238021000,
       "rawURL": "https://raw.githubusercontent.com/Kyome22/NSCatWindow/f1c7f3437704cd91dd548b382097c91587bc6dbf/README.md"
-    },
-    {
-      "ownerRepo": "Jack0Amano/SandboxSystem2D",
-      "sha": "720e599cf217834b9163f2785f74504fa4e9f73c",
-      "date": 1737956480000,
-      "rawURL": "https://raw.githubusercontent.com/Jack0Amano/SandboxSystem2D/720e599cf217834b9163f2785f74504fa4e9f73c/README.md"
     },
     {
       "ownerRepo": "kohta9521/Tunify_Service_Site",
