@@ -11,11 +11,12 @@ import { promises as fs } from "fs";
 const apiToken = process.env.LEADYOU_TOKEN;
 
 // Tap GitHub API
-const checkStatus = (response) => {
+const checkStatus = async (response) => {
   if (response.ok) {
     return response.json();
   } else {
-    throw new Error(`HTTP Error Response: ${response.status} ${response.statusText}`);
+    const body = await response.text();
+    throw new Error(`HTTP Error Response: ${response.status} ${response.statusText}\n${body}`);
   }
 };
 

@@ -51,7 +51,7 @@ jobs:
           npm ci
           npm run update-catalog
         env:
-          LEADYOU_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LEADYOU_TOKEN: ${{ secrets.LEADYOU_PAT }}
 
       - name: Commit Diff
         uses: stefanzweifel/git-auto-commit-action@v5
