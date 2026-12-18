@@ -33,12 +33,12 @@ Additionally you can fill other items we recommend you to fill (Tags, Advantages
 
 ## Requirements
 
-- Node.js: 24.22.1 (`.node-version`)
+- Node.js: 24.24.0 (`.node-version`)
 - npm: 12.2.1
 
 ## Build
 
-0. Use Node.js 24.22.1 and npm 12.2.1 (matching CI).
+0. Use Node.js 24.24.0 and npm 12.2.1 (matching CI).
 1. Please download this repository before deploying.
    ```sh
    git clone git@github.com:Hacknock/leadyou.git
